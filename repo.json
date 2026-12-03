@@ -3,8 +3,8 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.3.0.0",
-    "Description": "Frises Paladin et Mage noir, positionnels Moine et guides de 21 jobs. Réglages depuis la roue dentée de la liste des plugins.",
+    "AssemblyVersion": "0.3.1.0",
+    "Description": "Frise compacte, anticipation des weaves Paladin, incantations du Mage noir, cycle de base et positionnels du Moine et guides de 21 jobs. Réglages depuis la roue dentée de la liste des plugins.",
     "Punchline": "Frise réactive et guide de rotation en français.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796257480,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.0.zip",
-    "Changelog": "Version 0.3.0 de test. Modes strict et adaptatif, taille des icônes, noms des actions et raccourcis."
+    "LastUpdate": 1796259509,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.1.zip",
+    "Changelog": "Paladin : anticipation des weaves pendant leur recharge. Frise compacte et noms des sorts accessibles en haut des réglages. Mage noir : défilement pendant le cast. Moine : six GCD du cycle des formes."
   }
 ]
