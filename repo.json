@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.3.1.0",
+    "AssemblyVersion": "0.3.2.0",
     "Description": "Frise compacte, anticipation des weaves Paladin, incantations du Mage noir, cycle de base et positionnels du Moine et guides de 21 jobs. Réglages depuis la roue dentée de la liste des plugins.",
     "Punchline": "Frise réactive et guide de rotation en français.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796259509,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.1.zip",
-    "Changelog": "Paladin : anticipation des weaves pendant leur recharge. Frise compacte et noms des sorts accessibles en haut des réglages. Mage noir : défilement pendant le cast. Moine : six GCD du cycle des formes."
+    "LastUpdate": 1796319290,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.3.2.zip",
+    "Changelog": "Paladin : maintien des weaves annoncés à la confirmation du GCD, défilement pendant le délai de confirmation. Tailles indépendantes des icônes, noms, raccourcis et repères. Maj s’affiche S+ et Lame d’honneur reprend la touche d’Imperator."
   }
 ]
