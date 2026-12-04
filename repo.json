@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.4.0.0",
+    "AssemblyVersion": "0.4.1.0",
     "Description": "Frise d’entraînement monocible niveau 100 pour Paladin, Moine, Barde, Mage blanc et Mage noir. Modes strict et adaptatif, guides et synthèse, interface français/anglais. Single-target rotation trainer with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796406485,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.4.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.4.0.zip",
-    "Changelog": "Barde monocible et groupe, Moine solaire-lunaire, Mage blanc offensif avec prise en compte des soins. Interface et 21 guides FR/EN. Accès direct à la fiche de mise à jour Dalamud."
+    "LastUpdate": 1796426314,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.4.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.4.1.zip",
+    "Changelog": "Barde : procs reportés au GCD suivant, anticipation des weaves et Mâchoire de fer vers 4 s restantes. Mage blanc : maintien du sort au repère pendant son incantation et jusqu’à sa confirmation. BRD: stable proc and weave cues, earlier Iron Jaws. WHM: continuous cast display."
   }
 ]
