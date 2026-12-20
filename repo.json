@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.7.0.0",
+    "AssemblyVersion": "0.7.1.0",
     "Description": "Frise d’entraînement monocible niveau 100 pour 20 jobs. Ouvertures, cycles, bursts, modes strict et adaptatif, guides et synthèse. Single-target rotation trainer for 20 jobs with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797765696,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.0.zip",
-    "Changelog": "FR · Moteur adaptatif revu pour 20 jobs. Openers fixes, priorité à un seul oGCD par intervalle, suivi des charges et alertes de procs sur trois GCD. Ajustements ciblés pour le Ninja, le Danseur, le Barde et le Mage rouge. EN · Revised adaptive engine for 20 jobs. Fixed openers, single-weave preference, charge tracking and three-GCD proc warnings. Targeted changes for Ninja, Dancer, Bard and Red Mage."
+    "LastUpdate": 1797773185,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.1.zip",
+    "Changelog": "FR · Reprise après erreur sur 20 jobs, suivi des mudras du Ninja et des procs du Danseur et du Barde, moins de doubles weaves du Mage rouge. Menu avec recherche, thème rouge personnalisable et mascotte animée désactivable. EN · Recovery fixes across 20 jobs, Ninja mudras, Dancer and Bard procs, fewer Red Mage double weaves. Searchable settings, adjustable red theme and optional animated mascot."
   }
 ]
