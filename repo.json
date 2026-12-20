@@ -3,8 +3,8 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.5.1.0",
-    "Description": "Frise d’entraînement monocible niveau 100 pour Paladin, Moine, Barde, Mage blanc et Mage noir. Modes strict et adaptatif, guides et synthèse, interface français/anglais. Single-target rotation trainer with French and English UI.",
+    "AssemblyVersion": "0.6.0.0",
+    "Description": "Frise d’entraînement monocible niveau 100 pour 20 jobs. Ouvertures, cycles, bursts, modes strict et adaptatif, guides et synthèse. Single-target rotation trainer for 20 jobs with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796473027,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.5.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.5.1.zip",
-    "Changelog": "Mage noir : suivi continu des incantations, repère doré sur le prochain GCD, anticipation des weaves et conservation des actions annoncées lors des confirmations tardives. BLM: continuous cast display, highlighted next GCD and advance weave cues across delayed confirmations."
+    "LastUpdate": 1797730767,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.6.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.6.0.zip",
+    "Changelog": "FR · 15 nouveaux profils monocibles, soit 20 jobs au niveau 100. Suivi des incantations, oGCD plus espacés hors ouverture, alertes de procs et raccourcis des actions transformées. EN · 15 new single-target profiles for 20 jobs at level 100. Cast tracking, fewer double weaves after the opener, proc alerts and hotkeys for transformed actions."
   }
 ]
