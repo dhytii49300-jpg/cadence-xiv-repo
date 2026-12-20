@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.7.1.0",
+    "AssemblyVersion": "0.7.2.0",
     "Description": "Frise d’entraînement monocible niveau 100 pour 20 jobs. Ouvertures, cycles, bursts, modes strict et adaptatif, guides et synthèse. Single-target rotation trainer for 20 jobs with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797773185,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.1.zip",
-    "Changelog": "FR · Reprise après erreur sur 20 jobs, suivi des mudras du Ninja et des procs du Danseur et du Barde, moins de doubles weaves du Mage rouge. Menu avec recherche, thème rouge personnalisable et mascotte animée désactivable. EN · Recovery fixes across 20 jobs, Ninja mudras, Dancer and Bard procs, fewer Red Mage double weaves. Searchable settings, adjustable red theme and optional animated mascot."
+    "LastUpdate": 1797790300,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.2.zip",
+    "Changelog": "FR · Recalage des oGCD sur 20 jobs, suivi du combo du Machiniste, des procs et des ressources. Toxikon II en mouvement pour le Sage en cycle adaptatif. Cadenas en haut à droite de la frise et contraste réglable dans Apparence. EN · oGCD timing across 20 jobs, Machinist combo, proc and resource tracking. Sage can use Toxikon II while moving in adaptive practice. Top-right timeline lock and adjustable contrast under Appearance."
   }
 ]
