@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.6.1.0",
+    "AssemblyVersion": "0.7.0.0",
     "Description": "Frise d’entraînement monocible niveau 100 pour 20 jobs. Ouvertures, cycles, bursts, modes strict et adaptatif, guides et synthèse. Single-target rotation trainer for 20 jobs with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797763836,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.6.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.6.1.zip",
-    "Changelog": "FR · Frise stabilisée pour 20 jobs, recalage après un GCD manqué, préchargement des icônes et encart de proc avec raccourci. Contrôle des recharges avant les oGCD, moins de doubles hors ouverture, validation visuelle en fin de cast. EN · Smoother timeline for 20 jobs, missed GCD recovery, icon preloading and a separate proc panel with keybinds. Cooldown checks before weaving, fewer double weaves after the opener and visual confirmation at cast completion."
+    "LastUpdate": 1797765696,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.0.zip",
+    "Changelog": "FR · Moteur adaptatif revu pour 20 jobs. Openers fixes, priorité à un seul oGCD par intervalle, suivi des charges et alertes de procs sur trois GCD. Ajustements ciblés pour le Ninja, le Danseur, le Barde et le Mage rouge. EN · Revised adaptive engine for 20 jobs. Fixed openers, single-weave preference, charge tracking and three-GCD proc warnings. Targeted changes for Ninja, Dancer, Bard and Red Mage."
   }
 ]
