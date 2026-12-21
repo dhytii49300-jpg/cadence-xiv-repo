@@ -3,7 +3,7 @@
     "Author": "Cadence XIV",
     "Name": "Cadence XIV",
     "InternalName": "CadenceXIV",
-    "AssemblyVersion": "0.7.2.0",
+    "AssemblyVersion": "0.7.3.0",
     "Description": "Frise d’entraînement monocible niveau 100 pour 20 jobs. Ouvertures, cycles, bursts, modes strict et adaptatif, guides et synthèse. Single-target rotation trainer for 20 jobs with French and English UI.",
     "Punchline": "Frise d’entraînement FR/EN · Single-target rotation trainer.",
     "ApplicableVersion": "any",
@@ -16,9 +16,9 @@
     "RepoUrl": "https://github.com/dhytii49300-jpg/cadence-xiv-repo",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797790300,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.2.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.2.zip",
-    "Changelog": "FR · Recalage des oGCD sur 20 jobs, suivi du combo du Machiniste, des procs et des ressources. Toxikon II en mouvement pour le Sage en cycle adaptatif. Cadenas en haut à droite de la frise et contraste réglable dans Apparence. EN · oGCD timing across 20 jobs, Machinist combo, proc and resource tracking. Sage can use Toxikon II while moving in adaptive practice. Top-right timeline lock and adjustable contrast under Appearance."
+    "LastUpdate": 1797814678,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.3.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/dhytii49300-jpg/cadence-xiv-repo/main/CadenceXIV-0.7.3.zip",
+    "Changelog": "FR · Ajustement des rotations des 20 jobs à partir de combats sadiques publics. Recalage des combos en mode adaptatif, y compris le Chevalier dragon après une rupture ou une Griffe perçante. Ouvertures fixes, mode strict et priorité au single weave conservés. EN · Updated all 20 job rotations using public Savage logs. Adaptive combo recovery now covers broken chains and Dragoon’s Piercing Talon. Fixed openers, strict practice and the single-weave preference remain in place."
   }
 ]
